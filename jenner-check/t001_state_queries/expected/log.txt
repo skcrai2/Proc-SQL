@@ -1,0 +1,128 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*Course name STAT 5200
+5          Name: Susannah Craig
+6          #1A SAS Program PROC SQL*/
+7
+8          /* state.txt is not read here: a 12-row sample of its rows is inline below */
+9          data state;
+10         	infile datalines dlm='|';
+11         	input Var1 :$2. Var2 :$20. Var3 :$1. Var4-Var15;
+12         	datalines;
+25         ;
+26         run;
+NOTE: DATA WORK.STATE
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set WORK.STATE has 12 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27
+28         data state;
+29         	set state;
+30         	label
+31         	Var1="State Code"
+32         	Var2="State Name"
+33         	Var3="East or West of Mississippi River"
+34         	Var4="Census Bureau District Code"
+35         	Var5="Highest Recorded Temp"
+36         	Var6="Lowest Recorded Temp"
+37         	Var7="1980 population"
+38         	Var8="Population per Square Mile"
+39         	Var9="% Land Devoted to Agriculture"
+40         	Var10="% Urban Population"
+41         	Var11="Crimes per 100,000"
+42         	Var12="BTU's Used per Capita"
+43         	Var13="Per Capita Income"
+44         	Var14="% Labor force in Manufacturing"
+45         	Var15="Per Capita Military Contracts"
+46         ;
+47         Run;
+NOTE: DATA WORK.STATE
+
+
+NOTE: There were 12 observations read from the data set WORK.STATE.
+NOTE: The data set WORK.STATE has 12 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48
+49         Proc SQL;
+50         create table popgt5 as
+51         select *
+52         from state
+53         where Var7>=5000000;
+54         quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.POPGT5 created, with 5 rows and 15 columns.
+NOTE: PROC SQL statement used.
+55
+56         /*Course name STAT 5200
+57         Name: Susannah Craig
+58         #1B SAS Program PROC SQL*/
+59
+60         Proc SQL;
+61         create table state_1b as
+62         select 	*,
+63         		(Var10*Var7)/100 as UrbanPop,
+64         		(Var5-Var6) as TempRange
+65         from state
+66         ;
+67         quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.STATE_1B created, with 12 rows and 17 columns.
+NOTE: PROC SQL statement used.
+68
+69         /*Course name STAT 5200
+70         Name: Susannah Craig
+71         #1C SAS Program PROC SQL*/
+72
+73         Proc SQL;
+74         create table state_1c as
+75         select 	Var2,
+76         		Var5,
+77         		Var6,
+78         		(Var5-Var6) as TempRange
+79         from state
+80         order by Var2, Var5, Var6, TempRange desc;
+81         quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.STATE_1C created, with 12 rows and 4 columns.
+NOTE: PROC SQL statement used.
+82
+83         /*Course name STAT 5200
+84         Name: Susannah Craig
+85         #1D SAS Program PROC SQL*/
+86
+87         Proc SQL;
+88         title 'Observations with 1980 population larger than 5 million';
+89         create view popgt5view as
+90         select *
+91         from state
+92         where Var7>=5000000;
+93         select * from popgt5view;
+94
+95         /*Course name STAT 5200
+96         Name: Susannah Craig
+97         #1E SAS Program PROC SQL*/
+98
+99         Proc sql;
+NOTE: PROC SQL 
+
+NOTE: View popgt5view created.
+NOTE: PROC SQL statement used.
+100           describe view popgt5view;
+NOTE: PROC SQL 
+
+NOTE: SQL view WORK.POPGT5VIEW is defined as:
+ select *
+ from state
+ where Var7>=5000000;
+NOTE: PROC SQL statement used.

@@ -1,0 +1,13 @@
+                                Observations with 1980 population larger than 5 million                                1
+                                                                                 17:16 Wednesday, December 2, 2026
+
+                             East or        Census                                                                                                                          Per
+                             West of        Bureau   Highest    Lowest              Population         Land                Crimes     BTU's       Per    Labor force     Capita
+State                        Mississippi  District  Recorded  Recorded        1980  per Square   Devoted to       Urban       per  Used per    Capita             in   Military
+Code   State Name            River            Code      Temp      Temp  population        Mile  Agriculture  Population   100,000    Capita    Income  Manufacturing  Contracts
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+06     California            w                   9       134       -45    23667902         151         33.1      91.295      7592       241      8295           20.3      26387
+12     Florida               e                   5       109        -2     9746324         180         38.4      84.261      8048       225      7270          12.61       4650
+17     Illinois              e                   3       117       -35    11426518         205         83.3      83.298      4906       301      8066          25.81       1535
+39     Ohio                  e                   3       113       -39    10797630         263         61.3      73.333      5385       334      7285          30.12       3365
+48     Texas                 w                   7       120       -23    14229191          54           82      79.646      5826       545      7205          17.89       8229

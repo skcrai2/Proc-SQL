@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_joins",
+  "source_file": "PROC SQL Code.sas",
+  "source_blob_sha": "e50e280f76ab541726ee61eaf497454d441c7bdc",
+  "source_commit": "0d9893f772f1550cbf0f27872918c108cce12f0b",
+  "notes": "Sections 2A-2C of PROC SQL Code.sas verbatim: inner, full and left joins on LEFT/RIGHT."
+}

@@ -1,0 +1,30 @@
+                                                   The Jenner System             17:16 Wednesday, December 2, 2026     1
+
+LeftSubj    Height    Weight  RightSubj    Salary
+-------------------------------------------------
+       1        68       155          1     46000
+       3        65        99          3     67900
+       5        79       266          5     98202
+       6        70       190          6     88000
+                                                   The Jenner System             17:16 Wednesday, December 2, 2026     2
+
+LeftSubj    Height    Weight  RightSubj    Salary
+-------------------------------------------------
+       1        68       155          1     46000
+       3        65        99          3     67900
+       5        79       266          5     98202
+       6        70       190          6     88000
+       .         .         .          4     28200
+       .         .         .          7     57200
+       2        75       220          .         .
+       9        61       122          .         .
+                                                   The Jenner System             17:16 Wednesday, December 2, 2026     3
+
+LeftSubj    Height    Weight  RightSubj    Salary
+-------------------------------------------------
+       1        68       155          1     46000
+       3        65        99          3     67900
+       5        79       266          5     98202
+       6        70       190          6     88000
+       2        75       220          .         .
+       9        61       122          .         .
